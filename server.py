@@ -1,6 +1,3 @@
-import imp
-
-
 import os
 try:
     from SimpleHTTPServer import SimpleHTTPRequestHandler as Handler
